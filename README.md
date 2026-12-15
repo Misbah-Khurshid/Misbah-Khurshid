@@ -9,6 +9,10 @@ software development, and emerging technologies.
 ## 🛠️ Skills
 - C++
 - Python
+- HTML
+- CSS
+- JavaScript
+- VS Code
 - Git & GitHub
 - Object-Oriented Programming
 - Software Engineering
@@ -16,7 +20,8 @@ software development, and emerging technologies.
 ## 📚 Currently Learning
 - Data Structures and Algorithms
 - Object-Oriented Programming
-- Database Systems
+- JavaScript
+- Web Development
 - Software Testing
 
 ## 🚀 Projects
